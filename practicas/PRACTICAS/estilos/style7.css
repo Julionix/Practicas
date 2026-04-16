@@ -1,0 +1,15 @@
+body {
+    background: linear-gradient(to right, #000000 50%, #ffffff 50%);
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+p {
+    background: #ff5722;
+    color: white;
+    padding: 25px;
+    transform: rotate(-3deg);
+    font-weight: 900;
+    box-shadow: 10px 10px 0px rgba(0,0,0,0.2);
+}

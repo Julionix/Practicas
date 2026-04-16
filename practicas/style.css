@@ -1,0 +1,46 @@
+/*Css para index.html*/
+/*Que el esten dividios y de un lado sea los html y del otro lado sean los scripts y que esten enlazados con forme a su numeracion*/
+
+/*Estilos para el contenedor principal*/
+.contenedor {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 20px;
+}
+/*Estilos para la sección de HTML*/
+.html-section {
+    flex: 1;
+    margin-right: 20px;
+}
+/*Estilos para la sección de Scripts*/
+.scripts-section {
+    flex: 1;
+    margin-left: 20px;
+}
+/*Estilos para los títulos de las secciones*/
+.html-section h2,
+.scripts-section h2 {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+/*Estilos para los enlaces de los archivos HTML*/
+.html-section a {
+    display: block;
+    margin-bottom: 5px;
+    color: #007BFF;
+    text-decoration: none;
+}
+.html-section a:hover {
+    text-decoration: underline;
+}
+/*Estilos para los enlaces de los archivos JavaScript*/
+.scripts-section a {
+    display: block;
+    margin-bottom: 5px;
+    color: #28A745;
+    text-decoration: none;
+}
+.scripts-section a:hover {    text-decoration: underline;
+}

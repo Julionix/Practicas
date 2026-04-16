@@ -1,0 +1,20 @@
+body {
+    background-color: #f0f2f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: 'Segoe UI', sans-serif;
+}
+p {
+    background: white;
+    padding: 2rem;
+    border-left: 5px solid #007bff;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    color: #333;
+}
+noscript {
+    color: #d9534f;
+    font-weight: bold;
+    text-align: center;
+}
